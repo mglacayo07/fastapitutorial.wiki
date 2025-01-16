@@ -56,3 +56,10 @@ fastapi dev main.py
       INFO   Started server process [2845]
       INFO   Waiting for application startup.
       INFO   Application startup complete.```
+
+4. Prueba las ligas interactivas
+
+[http://127.0.0.1:8000/items/5?q=somequery](http://127.0.0.1:8000/items/5?q=somequery)
+Documentación interactiva de la API[http://127.0.0.1:8000/docs.](http://127.0.0.1:8000/docs.) [http://127.0.0.1:8000/docs.]
+Documentación de API Alternativa[http://127.0.0.1:8000/redoc](http://127.0.0.1:8000/redoc)
+
