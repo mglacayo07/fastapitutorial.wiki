@@ -55,13 +55,13 @@ fastapi dev main.py
       INFO   Started reloader process [2843] using WatchFiles
       INFO   Started server process [2845]
       INFO   Waiting for application startup.
-      INFO   Application startup complete.```
-
+      INFO   Application startup complete.
+```
 4. Prueba las ligas interactivas
 
-Query: http://127.0.0.1:8000/items/5?q=somequery
+Query: `[http://127.0.0.1:8000/items/5?q=somequery](http://127.0.0.1:8000/items/5?q=somequery)`
 
-Documentación de API interactiva http://127.0.0.1:8000/docs
-Documentación de API Alternativa http://127.0.0.1:8000/redoc
+Documentación de API interactiva `[http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)`
+Documentación de API Alternativa `[http://127.0.0.1:8000/redoc](http://127.0.0.1:8000/redoc)`
 
 
